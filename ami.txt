@@ -1,0 +1,6 @@
+
+Date	Organism	Antibiotic	Result	Notes
+2025-03-01	Enterobacter cloacae	Polymyxin B	Sensitive	
+2025-03-01	Enterobacter cloacae	Amoxicillin/clavulanate	Resistant	
+2025-03-01	Enterobacter cloacae	Cefotaxime	Resistant	
+...	...	...	...	...
